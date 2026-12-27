@@ -1,0 +1,489 @@
+[
+ {
+  "name": "LPFEEM01R",
+  "description": "Ручной возврат Late Payment fee для продуктов RCL, но иногда возврат идет на LSA",
+  "dr_gls": [
+   "4200100122"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100101",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "LLPFEM01R",
+  "description": "Ручной возврат Late Payment fee для продуктов Pos Loan, Moto Loan, Cash Loan, Business Loan, но иногда возврат идет на LSA",
+  "dr_gls": [
+   "4135101010000",
+   "4015101020000"
+  ],
+  "cr_gls": [
+   "1400100102",
+   "2700100101"
+  ]
+ },
+ {
+  "name": "TQRABA01R",
+  "description": "QR PH Reversal (Большинство чарджбеки с сылкой на тикеты)",
+  "dr_gls": [
+   "1900500102"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "LNTRIM01",
+  "description": "Payment reallocation. Ссылки на распоряжения есть не везде",
+  "dr_gls": [
+   "2700100101",
+   "1311100102",
+   "1900200103",
+   "2700100103"
+  ],
+  "cr_gls": [
+   "2700100101",
+   "1311100102",
+   "1900200103",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "LNTRIM01R",
+  "description": "Payment reallocation reversal",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "1900200103"
+  ]
+ },
+ {
+  "name": "LTCHCM01",
+  "description": "Loan manual cancelation ?????",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "LTCHCM01R",
+  "description": "Loan manual cancelation reversal",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "4135101010000"
+  ]
+ },
+ {
+  "name": "LIPCHA01R",
+  "description": "Loyalties. Operational write off",
+  "dr_gls": [
+   "4135101010000",
+   "2700100101"
+  ],
+  "cr_gls": [
+   "2700100101",
+   "1400100101",
+   "1311100102",
+   "4135101010000"
+  ]
+ },
+ {
+  "name": "Cash",
+  "description": "",
+  "dr_gls": [
+   "1390000000"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "INTRFM01",
+  "description": "Interest refund for (Incorrect grace period interest) RCL",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ },
+ {
+  "name": "INTRSM01R",
+  "description": "Interest reversal",
+  "dr_gls": [
+   "4100100107"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100101",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "FRLPMA01",
+  "description": "Прощение последнего платежа по кредиту",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "FRLPMA01R",
+  "description": "Реверсал прощения последнего платежа   по кредиту",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "4135101010000"
+  ]
+ },
+ {
+  "name": "ITRABA01R",
+  "description": "Реверсал входящих платежей по AllBank",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "1900100124"
+  ]
+ },
+ {
+  "name": "ITRABA01",
+  "description": "Входящий платеж по AllBank",
+  "dr_gls": [
+   "1900100124"
+  ],
+  "cr_gls": [
+   "2700100101",
+   "1311100102"
+  ]
+ },
+ {
+  "name": "LIPOMA01",
+  "description": "Disbursement to merchant",
+  "dr_gls": [
+   "1300100101"
+  ],
+  "cr_gls": [
+   "2500100401",
+   "2500100402",
+   "2500100403",
+   "2600100101"
+  ]
+ },
+ {
+  "name": "LIPOMA01R",
+  "description": "Disbursement to merchant Reversal",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "ITREPA01R",
+  "description": "Inward transfer EasyPay reversal",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "1900100123"
+  ]
+ },
+ {
+  "name": "ITREPA01",
+  "description": "",
+  "dr_gls": [
+   "1900100101"
+  ],
+  "cr_gls": [
+   "2700100101",
+   "1311100102"
+  ]
+ },
+ {
+  "name": "SLRDDA01",
+  "description": "Salary dedaction",
+  "dr_gls": [
+   "2320308560800"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100101",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "PRMCBM01",
+  "description": "Promo cashback",
+  "dr_gls": [
+   "4135101013000"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "ITRXDA01R",
+  "description": "Inward transfer Xendit reversal",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "1900100123"
+  ]
+ },
+ {
+  "name": "ITRXDA01",
+  "description": "Inward transfer Xendit",
+  "dr_gls": [
+   "1900100123"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "INTRSM01R",
+  "description": "Interest reversal",
+  "dr_gls": [
+   "4100100107"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100101",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "LRTACA01",
+  "description": "Loan replanishment by Tolerance Amount (Погашение кредита за счет толеранса)",
+  "dr_gls": [
+   "5400220101"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "AUB QRPH P2M Transfer",
+  "description": "AUB Cash in (обработка потерянных платежей)",
+  "dr_gls": [
+   "1110100401",
+   "1311100102"
+  ],
+  "cr_gls": [
+   "1110100401",
+   "1311100102",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "ITRPMA01R",
+  "description": "Inward transfer PayMongo reversal",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "1900100121"
+  ]
+ },
+ {
+  "name": "ITRPMA01",
+  "description": "Inward transfer PayMongo",
+  "dr_gls": [
+   "1900100121"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "LMFCHA01R",
+  "description": "Loan Monthly feeCharge reversal",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "1400100103",
+   "2700100101"
+  ]
+ },
+ {
+  "name": "MRCLCM01",
+  "description": "MatchMove chargeback",
+  "dr_gls": [
+   "2320201060800",
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "CIPDCA01",
+  "description": "Cash from posdated checks",
+  "dr_gls": [
+   "1535251560800"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "CIPDCA01R",
+  "description": "Cash from posdated checks reversal",
+  "dr_gls": [
+   "2700100101"
+  ],
+  "cr_gls": [
+   "1535251560800"
+  ]
+ },
+ {
+  "name": "RTLSAA01",
+  "description": "Refund?",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "FRDRFM01",
+  "description": "Fraud refund",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100101",
+   "2700100103"
+  ]
+ },
+ {
+  "name": "QRACBM01",
+  "description": "QR AllBank Chargeback",
+  "dr_gls": [
+   "1010030460800",
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ },
+ {
+  "name": "TRALBA01R",
+  "description": "AllBank Transfer reversal",
+  "dr_gls": [
+   "1900500102"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ },
+ {
+  "name": "TRALBA01",
+  "description": "AllBank Transfer",
+  "dr_gls": [
+   "1311100102",
+   "2700100103"
+  ],
+  "cr_gls": [
+   "1110100319"
+  ]
+ },
+ {
+  "name": "ECOMMA10R",
+  "description": "Electronic commerce reversal",
+  "dr_gls": [
+   "2320201060800"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ },
+ {
+  "name": "CHRTSM01",
+  "description": "Charge Back from tier-1",
+  "dr_gls": [
+   "4135101011500"
+  ],
+  "cr_gls": [
+   "1311100102",
+   "2700100101"
+  ]
+ },
+ {
+  "name": "QCQRAA01R",
+  "description": "Quasi Cash QR PH in All bank",
+  "dr_gls": [
+   "1900500102"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ },
+ {
+  "name": "LSFCHA01R",
+  "description": "Loan service fee reversal (Возврат комиссий по кредитам)",
+  "dr_gls": [
+   "4135101010000"
+  ],
+  "cr_gls": [
+   "2700100101"
+  ]
+ },
+ {
+  "name": "CASHFM01R",
+  "description": "Cash fee reversal",
+  "dr_gls": [
+   "4200100123"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ },
+ {
+  "name": "PECPYM01R",
+  "description": "EasyPay payment revelsal",
+  "dr_gls": [
+   "1311100102"
+  ],
+  "cr_gls": [
+   "1900100101"
+  ]
+ },
+ {
+  "name": "CHRTSM10",
+  "description": "Charge beck Matchmove",
+  "dr_gls": [
+   "4135101011500"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ },
+ {
+  "name": "POSPRA10R",
+  "description": "POS purchase reversal",
+  "dr_gls": [
+   "2320201060800"
+  ],
+  "cr_gls": [
+   "1311100102"
+  ]
+ }
+]

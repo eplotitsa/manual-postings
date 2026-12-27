@@ -1,0 +1,3522 @@
+[
+{
+"number": "1",
+"name": "Assets",
+"account_type": "Asset",
+"hierarchy": "root",
+"parent": null,
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1000",
+"name": "Cash on hand",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010",
+"name": "Cash in banks",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1015",
+"name": "Deposits with banks",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1020",
+"name": "Deposits with central bank",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1030",
+"name": "Check and other Cash Items",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1210",
+"name": "Loans to Customers - Retail",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1295",
+"name": "Loans to Customers - Legacy",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1515",
+"name": "Prepaid expenses",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520",
+"name": "Receivables and advances",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1525",
+"name": "Inventory",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1530",
+"name": "Refundable Deposits",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535",
+"name": "Payment systems, clients",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1540",
+"name": "Sales Contract Receivable",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1545",
+"name": "Sinking fund",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1550",
+"name": "Closed banks",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1555",
+"name": "Interbranch clearing account",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1599",
+"name": "Other Assets",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610",
+"name": "Fixed assets",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1690",
+"name": "Right-of-use assets",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1695",
+"name": "Investment property",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1910",
+"name": "Deferred tax assets",
+"account_type": "Asset",
+"hierarchy": "header",
+"parent": "1",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535159060800",
+"name": "Receivables. Payment channel. Paynamics",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535159160800",
+"name": "Receivables. Payment channel. Paymongo",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535159260800",
+"name": "Receivables. Payment channel. ECPay",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535159360800",
+"name": "Receivables. Payment channel. Xendit",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535159460800",
+"name": "Receivables. Payment channel. QRPH",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535159560800",
+"name": "Receivables. Payment channel. Allbank",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1000101060800",
+"name": "Cash on hand. PH. Vault",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1000",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1000102060800",
+"name": "Cash on hand. PH. Teller",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1000",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1000102560800",
+"name": "Cash in Bank. PH. Petty cash fund",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1000",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010000860800",
+"name": "Cash in bank. PH. UB. 1991",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010000960800",
+"name": "Cash in bank. PH. UB. 2190",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010001360800",
+"name": "Cash in bank. PH. UB. 9440",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010001460800",
+"name": "Cash in bank. PH. UB. 4640. PHP",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010011084000",
+"name": "Cash in bank. USD. UB. 3348",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010030060800",
+"name": "Cash in bank. PH. AllBank. 0078",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010030160800",
+"name": "Cash in bank. PH. AllBank. 0404",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010050160800",
+"name": "Cash in bank. PH. AUB. 2240",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010050284000",
+"name": "Cash in bank. PH. AUB. 0873",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010050484000",
+"name": "Cash in bank. USD. AUB. 0655",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010050660800",
+"name": "Cash in bank. PH. AUB. 2348",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010060060800",
+"name": "Cash in bank. PH. BDO.7871",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010070060800",
+"name": "Cash in bank. PH. BPI. 8424",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010070160800",
+"name": "Cash in bank. PH. BPI. 3327",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010080060800",
+"name": "Cash in bank. PH. PB. 0603",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010080160800",
+"name": "Cash in bank. PH. PB. 1000",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010090060800",
+"name": "Cash in bank. PH. MBP. 5186",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010090160800",
+"name": "Cash in bank. PH. MBP. 3475",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010090260800",
+"name": "Cash in bank. PH. MBP. 4020",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010090360800",
+"name": "Cash in bank. PH. MBP. 4013",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010100060800",
+"name": "Cash in bank. PH. LBP. 0824",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010100160800",
+"name": "Cash in bank. PH. LBP. 2800",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010100260800",
+"name": "Cash in bank. PH. LBP. 2757. PHP",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010110060800",
+"name": "Cash in bank. PH. EWB. 8784",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010120060800",
+"name": "Cash in bank. PH. CBC. 8316",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010130060800",
+"name": "Cash in bank. PH. CLB. 1640",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1010190360800",
+"name": "Cash in bank. PH. Xendit. p768. PHP",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1010301060800",
+"name": "Cash in Bank. PH. BRB. 0470",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1015000160800",
+"name": "Deposit. PH. UB. 0250",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1015010160800",
+"name": "Deposit. Bank. PH. BDO. 5176",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1015011060800",
+"name": "Deposit. Bank. PH. BDO. 1938",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1015020060800",
+"name": "Deposit. Bank. PH. BoM. 9350",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1015050060800",
+"name": "Deposit. Bank. PH. CBC. PHP. XXXX",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1015060060800",
+"name": "Deposit. Bank. PH. LBP. PHP. XXXX",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1020101060800",
+"name": "Deposit. Central Bank. BSP. DDA. 4620",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1020",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1020151060800",
+"name": "Deposit. Central Bank. BSP. DDA. Instapay",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1020",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1030101060800",
+"name": "Cash. Checks and other cash items",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1030",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": true
+},
+{
+"number": "1210101060800",
+"name": "Loans to customers. Principal",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1210101560800",
+"name": "Loans to customers. Interest",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1210102060800",
+"name": "Loans to customers. Fee regular",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1210102160800",
+"name": "Loans to customers. Fee cash",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1210102560800",
+"name": "Loans to customers. Late payment fee",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1210151060800",
+"name": "Loans to customers. Purchase discount",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1210301060800",
+"name": "Loans to customers. Allowance for credit losses",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1295101060800",
+"name": "Loans to customers. Legacy. Principal",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1295",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1295101560800",
+"name": "Loans to customers. Legacy. Interest",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1295",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1295201060800",
+"name": "Loans to customers. Legacy. Allowance for credit losses",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1295",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1515109500000",
+"name": "Prepaid expenses. Others",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1515",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520151060800",
+"name": "Advances. 3rd. PHP",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520151560800",
+"name": "Advances. Payment provider. Expenses",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520201560800",
+"name": "Advances. Employee. Travel and expenses",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520251060800",
+"name": "Other assets. Deposits. Visa Hold-Out",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520301060800",
+"name": "Receivables. Trade. 3rd",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520301084000",
+"name": "Receivable Trade 3rd party (USD)",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520301560800",
+"name": "Receivables. Trade. IC. PHP",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520302060800",
+"name": "Receivables. Trade. Insurance. Lending",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520351060800",
+"name": "Receivables. Interest. Time deposit",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1520",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1520951560800",
+"name": "Receivables. Receipts Control Account",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1599",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1525102000000",
+"name": "Inventory. Office supplies",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1525",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1530101060800",
+"name": "Refundable deposits. Suppliers",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1530",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535101060800",
+"name": "Receivables. Payment providers. Investigation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535101560800",
+"name": "Receivables. Advances from clients. Investigation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1599",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535109060800",
+"name": "Account Receivables (AR). Investigation PHP",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535109084000",
+"name": "Account Receivables (AR). Investigation USD",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535151060800",
+"name": "Advances. Payment channel. Loans",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535151560800",
+"name": "Receivables. Payment channel. Loans",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535158584000",
+"name": "CCY Exchange USD",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535252060800",
+"name": "Other assets. Shortage. Cash on hand teller",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1599",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535252560800",
+"name": "Other assets. Shortage. Cash on hand vault",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1599",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535253060800",
+"name": "GL - Advances. Deposits. Clearance. Allbank",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535301060800",
+"name": "Receivables. Visa Settlement. PHP",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1535301084000",
+"name": "Visa Settlement Account USD",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1535",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1540101060800",
+"name": "Receivables. Sales contract. Principal",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1540",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1540101560800",
+"name": "Receivables. Sales contract. Interest",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1540",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1540102060800",
+"name": "Receivables. Sales contract. Amortized cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1540",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1540109560800",
+"name": "Receivables. Sales contract. Allowance for impairment loss",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1540",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1545101060800",
+"name": "Other assets. Sinking fund. Retirement",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1545",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1550101060800",
+"name": "Other assets. Balance with closed banks. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1550",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1550151060800",
+"name": "Other assets. Balance with closed banks. Allowance",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1550",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1555101060800",
+"name": "Other assets. Interbranch clearing account",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1555",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1590101060800",
+"name": "Other assets. Cash in transit",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1599",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1599101060800",
+"name": "Other assets. SORT !!!",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1599",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610101000000",
+"name": "Fixed assets. Land. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1610",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610151000000",
+"name": "Fixed assets. Building. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1610",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610151500000",
+"name": "Fixed assets. Building. Accumulated depreciation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1610",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610251000000",
+"name": "Fixed assets. Transportation equipment. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1610",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610251500000",
+"name": "Fixed assets. Transportation equipment. Accumulated depreciation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1610",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610301000000",
+"name": "Fixed assets. F&F. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1610",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1610301500000",
+"name": "Fixed assets. F&F. Accumulated depreciation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1610",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1690101000000",
+"name": "Fixed assets. ROU. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1690",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1690101500000",
+"name": "Fixed assets. ROU. Accumulated depreciation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1690",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1695101000000",
+"name": "Fixed assets. Investment. Land. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1695",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1695101500000",
+"name": "Fixed assets. Investment. Land. Accumulated depreciation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1695",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1695151000000",
+"name": "Fixed assets. Investment. Building. Cost",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1695",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1695151500000",
+"name": "Fixed assets. Investment. Building. Accumulated depreciation",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1695",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "1910101000000",
+"name": "Deferred tax assets. Reserves",
+"account_type": "Asset",
+"hierarchy": "detail",
+"parent": "1910",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2",
+"name": "Liabilities",
+"account_type": "Liability",
+"hierarchy": "root",
+"parent": null,
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2010",
+"name": "Deposit Liabilities",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2310",
+"name": "Income tax payable",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315",
+"name": "Other tax liabilities",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320",
+"name": "Advances. Deposits. Clearance",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2325",
+"name": "Vendors & Employees",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2330",
+"name": "ROU & Lease",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2340",
+"name": "Deposit for future subscription",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2345",
+"name": "Interbranch clearing account1",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2399",
+"name": "Other Liabilities",
+"account_type": "Liability",
+"hierarchy": "header",
+"parent": "2",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320153060800",
+"name": "Other liabilities. Corporate Checks",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320301560800",
+"name": "Payables. Client",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320309060800",
+"name": "Advances. Clients. Clearance",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2010101060800",
+"name": "Deposits. 3-rd. Principal",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2010101560800",
+"name": "Deposits. All. Interest",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2010901060800",
+"name": "Deposits. Due to Treasurer of the Philippines. Principal",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2010951060800",
+"name": "Deposits. Unclaimed balances. Savings",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2010951560800",
+"name": "Deposits. Unclaimed balances. Checkings",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2310101000000",
+"name": "Payables. Taxes. Income tax",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2310",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315101000000",
+"name": "Payables. Taxes. GRT",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315151000000",
+"name": "Payables. Taxes. Sales",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315201000000",
+"name": "Payables. Taxes. Wht compensation",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315201500000",
+"name": "Payables. Taxes. Wht expanded",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315202000000",
+"name": "Payables. Taxes. Wht final on deposits",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315203500000",
+"name": "Payables. Taxes. Witholded estate tax",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315301000000",
+"name": "Payables. Taxes. DST",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2315401000000",
+"name": "Payables. Social funds. SSS, Pag-ibig, PHIC",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2315",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320151060800",
+"name": "Advances. Deposits. Clearance-PesoNet",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320151260800",
+"name": "Advances. Deposits. Clearance. Instapay",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320151560800",
+"name": "Payables. Deposits. Clearance",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320152060800",
+"name": "Other liabilities. Overage. Cash on hand teller",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2399",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320152560800",
+"name": "Other liabilities. Overage. Cash on hand vault",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2399",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320201560800",
+"name": "Central Settlement Account (CSA) PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320201584000",
+"name": "Central Settlement Account (CSA) USD",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320201660800",
+"name": "Payables. Visa Settlement. PHP.",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320201684000",
+"name": "Payables. Visa Settlement. USD",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320202060800",
+"name": "Payables. Chargeback. Visa PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320202084000",
+"name": "Payables. Chargeback. Visa USD",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320202560800",
+"name": "Account Payables (AP). Investigation PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320202584000",
+"name": "Account Payables (AP). Investigation USD",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320209060800",
+"name": "CCY Exchange PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320251060800",
+"name": "Payables. Merchants. Disbursements",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320301060800",
+"name": "Advances. Clients. Lending",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2325",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320309260800",
+"name": "Payables. Client cashback. Technical Instafin",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320401060800",
+"name": "Payables. Clients. Cashback",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2320",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320901060800",
+"name": "Payables. Notarial fees",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2325",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2320991060800",
+"name": "Payables. Disbursement Control Account",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2399",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2325101060800",
+"name": "Payables. Trade. 3-rd. PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2325",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2325101560800",
+"name": "Payables. Trade. IC. PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2325",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2325102060800",
+"name": "Payables. Trade. Insurance. Lending",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2325",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2325151060800",
+"name": "Accrued expenses. 3rd. PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2325",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2325251060800",
+"name": "Payables. Staff. Reimbursements. PHP",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2325",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2330151060800",
+"name": "Liabilities. ROU. Principal",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2330",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2340101060800",
+"name": "Liabilities. Deposit for future subscription",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2340",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2345101060800",
+"name": "Other liabilities. Interbranch clearing account",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2345",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "2399101060800",
+"name": "Other liabilities. SORT !!!",
+"account_type": "Liability",
+"hierarchy": "detail",
+"parent": "2399",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3",
+"name": "Equity",
+"account_type": "Equity",
+"hierarchy": "root",
+"parent": null,
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3010",
+"name": "Share capital",
+"account_type": "Equity",
+"hierarchy": "header",
+"parent": "3",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3110",
+"name": "Acquisition",
+"account_type": "Equity",
+"hierarchy": "header",
+"parent": "3",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3010101000000",
+"name": "Equity. Capital. Share capital",
+"account_type": "Equity",
+"hierarchy": "detail",
+"parent": "3010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3015101000000",
+"name": "Equity. Capital. Deposit for subscription",
+"account_type": "Equity",
+"hierarchy": "detail",
+"parent": "3010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3020101000000",
+"name": "Equity. Capital. Additional paid-in capital",
+"account_type": "Equity",
+"hierarchy": "detail",
+"parent": "3010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3115101000000",
+"name": "Equity. Retained earnings. Opening balance",
+"account_type": "Equity",
+"hierarchy": "detail",
+"parent": "3110",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3120101000000",
+"name": "Equity. Retained earnings. Current profit and loss",
+"account_type": "Equity",
+"hierarchy": "detail",
+"parent": "3110",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "3110101000000",
+"name": "Equity. Retained earnings. Acquisition",
+"account_type": "Equity",
+"hierarchy": "detail",
+"parent": "3110",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4",
+"name": "Income",
+"account_type": "Income",
+"hierarchy": "root",
+"parent": null,
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010",
+"name": "Interest income",
+"account_type": "Income",
+"hierarchy": "header",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015",
+"name": "Fees and commisions income",
+"account_type": "Income",
+"hierarchy": "header",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4090",
+"name": "Recovery",
+"account_type": "Income",
+"hierarchy": "header",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4125",
+"name": "Payment systems and channels fees",
+"account_type": "Income",
+"hierarchy": "header",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4310",
+"name": "Foreign exchange",
+"account_type": "Income",
+"hierarchy": "header",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4330",
+"name": "Other Income",
+"account_type": "Income",
+"hierarchy": "header",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4135101010000",
+"name": "Loyalties. Operational write-offs",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4135101012000",
+"name": "[X]Loyalties. Deposits. Cashback",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "94135151010000",
+"name": "[X]Loyalties. Deposits. Cashback",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010101010000",
+"name": "Interest income. Interest income",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010101010500",
+"name": "Interest income. Service fee income",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010101510000",
+"name": "Interest income. Amortisation of purchase discount",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010151010000",
+"name": "Interest income. Deposits. Regular. Commercial banks",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010251010000",
+"name": "Interest income. Sales contract receivables",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010951010000",
+"name": "Interest income. Legacy book. Regular",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4010951010500",
+"name": "Interest income. Legacy book. Long term",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4010",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015101010000",
+"name": "Fee income. Fee regular",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015101010500",
+"name": "Fee income. Fee cash",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015101011500",
+"name": "Fee income. FER fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015101014500",
+"name": "Fee income. Early settlement fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015101020000",
+"name": "Fee income. Late payment fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015101510000",
+"name": "Fee income. Merchant discount fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151010000",
+"name": "Fee income. Deposits. Below Maintaining Balance",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151010500",
+"name": "Fee income. Deposits. Bounced Cheque",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151011000",
+"name": "Fee income. Deposits. Checkbook Fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151011500",
+"name": "Fee income. Deposits. Dormancy Fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151012000",
+"name": "Fee income. Deposits. SPO",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151012500",
+"name": "Fee income. Deposits. Bank Certificate",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151013000",
+"name": "Fee income. Deposits. Close Account Fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151013500",
+"name": "Fee income. Deposits. Card Issuance Fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015151014000",
+"name": "Fee income. Deposits. Pre-termination penalty",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015201010000",
+"name": "Fees and Commission Revenue. Interchange Revenue PHP",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015201010500",
+"name": "Fees and Commission Expense. Interchange Revenue USD",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015251510000",
+"name": "Fee income. Payments. International Remittance.USD",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015951010000",
+"name": "Fee income. Legacy. Late payment fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015951010500",
+"name": "Fee income. Legacy. Early repayment fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015951011000",
+"name": "Fee income. Legacy. GRT Fee",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4015951013500",
+"name": "Fee income. VAS. Insurance",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4015",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4090101010000",
+"name": "Recovery. Principal",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4090",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4090101510000",
+"name": "Recovery. Interest",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4090",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4090101510500",
+"name": "Recovery. Fee regular",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4090",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4090101520000",
+"name": "Recovery. Penalty",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4090",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4090151010000",
+"name": "Recovery. Legacy. Principal",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4090",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4090151510000",
+"name": "Recovery. Legacy. Revenue",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4090",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4125101010000",
+"name": "Payment channel fees. Disbursement",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4125",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4125101510000",
+"name": "Payment channel fees. Repayment",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4125",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4125151010000",
+"name": "Fees. Deposits. Payment systems fees for deposits cash in",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4125",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4125151010500",
+"name": "Fees. Deposits. Payment systems fees for deposits cash out",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4125",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4310101010000",
+"name": "Forex. Transaction. Gain",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4310",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4310101510000",
+"name": "Forex. Revaluation. Gain",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4310",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4315151010500",
+"name": "Other Income. Gain on sale of Fixed Assets",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4330",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4410101010000",
+"name": "Forex. Transaction. Loss",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4310",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4410101510000",
+"name": "Forex. Revaluation. Loss",
+"account_type": "Income",
+"hierarchy": "detail",
+"parent": "4310",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "5",
+"name": "Expenses",
+"account_type": "Expense",
+"hierarchy": "root",
+"parent": null,
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4110",
+"name": "Interest expense",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4115",
+"name": "Reserves",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4120",
+"name": "Taxes",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4130",
+"name": "Fees and commisions expense",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4210",
+"name": "Remuneration",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215",
+"name": "Other staff costs",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220",
+"name": "Services",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4285",
+"name": "Taxes1",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4290",
+"name": "Depreciation & amortization",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4295",
+"name": "Other Expenses",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4425",
+"name": "IC Income / Expense",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4910",
+"name": "Income Tax",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4915",
+"name": "Deferred Tax",
+"account_type": "Expense",
+"hierarchy": "header",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4135101011000",
+"name": "Loyalties. Tolerance",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "5555555555",
+"name": "Dummy code (not used)",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "5",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4110101010000",
+"name": "Interest Expense. Deposits",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4110",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4115101010000",
+"name": "Reserves. Provisions. Regular",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4115",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4115151010000",
+"name": "Reserves. Provisions. Legacy",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4115",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4120101010000",
+"name": "Taxes. Sales. GRT",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4120",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4120151010000",
+"name": "Taxes. Deposits. Withholding tax",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4120",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4120151510000",
+"name": "Taxes. Deposits. Documentary stamp tax",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4120",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4130151010000",
+"name": "Fees and Commission Expense. PDIC Insurance on deposits",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4130201010000",
+"name": "Fees and Commission Expense. PHP",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4130201010500",
+"name": "Fees and Commission Expense. USD",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4130201510000",
+"name": "Fees and Commission Expense. Interchange Expense PHP",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4130201510500",
+"name": "Fees and Commission Expense. Interchange Expense USD",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4130251510000",
+"name": "Fees and Commission Expense. Payments. International remittance. USD",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4135151010000",
+"name": "Loyalties. Deposits. Cashback",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4135151510000",
+"name": "Loyalties. Deposits. Payment systems fees for deposits cash in",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4130",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4210101010000",
+"name": "Staff. Salaries. Gross",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4210101010500",
+"name": "Staff. Salaries. 13th salary",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4210101020500",
+"name": "Staff. Salaries. Bonus. Productivity",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4210101510000",
+"name": "Staff. Taxes. Social taxes",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4210151010000",
+"name": "Contractors. Gross",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4210",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215102010000",
+"name": "Hiring. Headhunting",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215103010000",
+"name": "Hiring. Pre-employment medical exam",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215151010000",
+"name": "Staff. Online Learning",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215151510000",
+"name": "Staff. Seminars and trainings",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215202010000",
+"name": "Staff. Membership",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215351010500",
+"name": "Staff. Travel. Transportation",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215351011000",
+"name": "Staff. Travel. Visa",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215351011500",
+"name": "Staff. Travel. Meals and allowances",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215401010000",
+"name": "Staff. Representational expenses",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4215451010000",
+"name": "Staff. Health Insurance",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4215",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220001010500",
+"name": "Incentives. Merchant fee. Payment provider fees",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220002510000",
+"name": "Incentives. Comissions for new deposits",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220102510000",
+"name": "Marketing. Promotional materials",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220161510500",
+"name": "Partners. Sponsorships",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220161511500",
+"name": "Partners. Affiliate digital",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220161512500",
+"name": "Partners. Activation",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220162010500",
+"name": "Display. Performance",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220164010000",
+"name": "Branding. Social media management",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220164011500",
+"name": "Branding. Advertising",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220164510000",
+"name": "Media. Media and PR",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220165010000",
+"name": "Branch. Collaterals",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220165010500",
+"name": "Branch. Payment collection services",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220201010000",
+"name": "Compliance. AML",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220251010000",
+"name": "Collection. Collection agency fee",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220351010000",
+"name": "Software. Product. Loan management system",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220351510000",
+"name": "Software. Corporate. Office",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220351511500",
+"name": "Software. Corporate. Video",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220355510500",
+"name": "Software. HRMS",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220901010000",
+"name": "Corporate. Legal. Legal consulting",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220901012000",
+"name": "Corporate. Legal. Corporate administrators fees",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220901012500",
+"name": "Corporate. Legal. Government duties and taxes",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220901013000",
+"name": "Corporate. Legal. Notarial Fee",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220901013500",
+"name": "Corporate. Legal. Litigation Expense",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220901020000",
+"name": "Corporate. Legal. Bank supervision fee",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220901510500",
+"name": "Corporate. IT. Safety deposits box rental",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220902010000",
+"name": "Corporate. HR. Payroll services",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220902511000",
+"name": "Corporate. Finance. Accounting and tax consulting",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220902511500",
+"name": "Corporate. Finance. Financial audits",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220902520000",
+"name": "Corporate. Finance. Bank fees and charges",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220902530000",
+"name": "Corporate. Finance. Fines and penalties",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220902530500",
+"name": "Corporate. Finance. Reconciliation losses",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220902530600",
+"name": "Corporate. Finance. Reconciliation losses - non loan cycle",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951010000",
+"name": "Office. Rent",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951510500",
+"name": "Office. Telephone and internet",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951511000",
+"name": "Office. Delivery",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951511500",
+"name": "Office. Security",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951512000",
+"name": "Office. Cleaning",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951512500",
+"name": "Office. Supplies",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951513000",
+"name": "Office. Insurance",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220951513500",
+"name": "Office. Pantry",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220952011500",
+"name": "Office. Repairs",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220952510000",
+"name": "Office. ROUA. Depreciation",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220952510500",
+"name": "Office. ROUA. Interest expense",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4220953510000",
+"name": "Office. Renovation. Interior Design",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4285101010000",
+"name": "Taxes. DST on capital contribution",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4285",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4285151010000",
+"name": "Taxes. VAT on Transfer Pricing",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4220",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4285251010000",
+"name": "Taxes. Discount sales tax",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4285",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4290101010500",
+"name": "Depreciation. Building",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4290",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4290101011500",
+"name": "Depreciation. Transportation equipment.",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4290",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4290101012000",
+"name": "Depreciation. Furniture and fixtures",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4290",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4290101013500",
+"name": "Depreciation. Investment property",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4290",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4295101010000",
+"name": "Other. Sort",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4295",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4310151010000",
+"name": "Forex. Matchmove",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4295",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4425151010000",
+"name": "Other expense. Collection fee for loans to rural bank",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4425",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4425201010000",
+"name": "Other expense. Transfer pricing general",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4425",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4425251010000",
+"name": "Other expense. RB Outsource. Marketing",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4425",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4425251510000",
+"name": "Other expense. RB Outsource. HR",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4425",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4425252010000",
+"name": "Other expense. RB Outsource. IT",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4425",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4425252510000",
+"name": "Other expense. RB Outsource. Payroll",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4425",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4910101010000",
+"name": "Income Tax Expense",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4910",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+},
+{
+"number": "4915101010000",
+"name": "Deferred Tax Expense. Reserves",
+"account_type": "Expense",
+"hierarchy": "detail",
+"parent": "4915",
+"subledger_type": "",
+"head_office_only": false,
+"cash_relevant": false
+}
+]
